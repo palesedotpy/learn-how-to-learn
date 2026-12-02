@@ -4,7 +4,7 @@
 
 ## Key ideas
 
-- **The octopus of attention.** The course pictures working memory as an octopus with about four arms. Each arm can reach into long-term memory and grab a pattern. When you focus, the arms link to each other and to long-term memory. When you are stressed or distracted, the octopus loses its grip.
+- **The octopus of attention.** Barbara Oakley pictures working memory as an octopus with about four arms. Each arm can reach into long-term memory and grab a pattern. When you focus, the arms link to each other and to long-term memory. When you are stressed or distracted, the octopus loses its grip.
 - **A chunk is a well-practised neural pattern.** Once formed, a single arm can pull out the whole chunk, without assembling it piece by piece.
   - Examples: tying your shoelaces, reversing a car, the steps of solving a quadratic equation.
 - **The jigsaw image.** Each chunk is a piece of a puzzle. Chunking fills in pieces. Seeing the "big picture" (the box lid) shows you where the pieces go. Several connected pieces make a larger chunk.
